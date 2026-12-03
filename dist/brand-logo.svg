@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE066"/>
+      <stop offset="100%" stop-color="#FFD24A"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#g)" stroke="#F5B800" stroke-width="4"/>
+  <ellipse cx="100" cy="118" rx="52" ry="58" fill="white" opacity=".95"/>
+  <circle cx="82" cy="82" r="14" fill="white" stroke="#2a1b42" stroke-width="2"/>
+  <circle cx="118" cy="82" r="14" fill="white" stroke="#2a1b42" stroke-width="2"/>
+  <circle cx="86" cy="84" r="3" fill="#2a1b42"/>
+  <circle cx="122" cy="84" r="3" fill="#2a1b42"/>
+  <path d="M88 98 Q100 108 112 98" fill="none" stroke="#E91E8C" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="168" text-anchor="middle" font-family="Fredoka,Arial,sans-serif" font-size="16" font-weight="700" fill="white">YOUR</text>
+  <text x="100" y="186" text-anchor="middle" font-family="Fredoka,Arial,sans-serif" font-size="18" font-weight="700" fill="#E91E8C">LILL ONE</text>
+</svg>
